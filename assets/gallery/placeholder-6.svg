@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Loc pentru o fotografie a noastră">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#160c2c"/><stop offset=".5" stop-color="#481f5a"/><stop offset="1" stop-color="#c2758a"/></linearGradient>
+    <radialGradient id="g1" cx=".3" cy=".25" r=".58"><stop offset="0" stop-color="#f3d2b3" stop-opacity=".45"/><stop offset="1" stop-color="#f3d2b3" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx=".84" cy=".8" r=".55"><stop offset="0" stop-color="#e2b714" stop-opacity=".35"/><stop offset="1" stop-color="#e2b714" stop-opacity="0"/></radialGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1dd"/><stop offset=".55" stop-color="#f3d2b3"/><stop offset="1" stop-color="#e2b714"/></linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#g2)"/>
+  <rect width="1200" height="1200" fill="url(#g1)"/>
+  <ellipse cx="600" cy="560" rx="430" ry="180" fill="none" stroke="url(#art)" stroke-opacity=".5" stroke-width="3" transform="rotate(-24 600 560)"/>
+  <circle cx="188" cy="392" r="10" fill="#e2b714"/>
+  <path d="M600 790 C 430 660 350 560 350 466 C 350 386 418 332 496 332 C 548 332 584 360 600 406 C 616 360 652 332 704 332 C 782 332 850 386 850 466 C 850 560 770 660 600 790 Z" fill="url(#art)" fill-opacity=".22" stroke="url(#art)" stroke-width="9" stroke-linejoin="round"/>
+  <g fill="#fff1dd">
+    <circle cx="150" cy="170" r="4"/><circle cx="1010" cy="190" r="4"/><circle cx="1090" cy="440" r="3"/><circle cx="170" cy="700" r="3"/><circle cx="980" cy="960" r="3.5"/><circle cx="270" cy="1010" r="3"/><circle cx="560" cy="130" r="3"/><circle cx="820" cy="110" r="2.5"/><circle cx="430" cy="250" r="2.5"/>
+  </g>
+  <text x="600" y="1090" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="34" letter-spacing="12" fill="#fbe3c8" fill-opacity=".9">I &amp; S</text>
+</svg>

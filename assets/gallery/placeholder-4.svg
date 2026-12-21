@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Loc pentru o fotografie a noastră">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#09090b"/><stop offset=".55" stop-color="#261226"/><stop offset="1" stop-color="#7b3550"/></linearGradient>
+    <radialGradient id="g1" cx=".5" cy=".46" r=".55"><stop offset="0" stop-color="#e8a0a8" stop-opacity=".34"/><stop offset="1" stop-color="#e8a0a8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx=".86" cy=".12" r=".4"><stop offset="0" stop-color="#e2b714" stop-opacity=".35"/><stop offset="1" stop-color="#e2b714" stop-opacity="0"/></radialGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde9d4"/><stop offset=".6" stop-color="#e8a0a8"/><stop offset="1" stop-color="#e2b714"/></linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#g1)"/>
+  <rect width="1200" height="1200" fill="url(#g2)"/>
+  <g fill="none" stroke="url(#art)" stroke-width="10" stroke-linejoin="round">
+    <path d="M600 780 C 420 642 340 542 340 448 C 340 366 410 312 490 312 C 544 312 580 340 600 388 C 620 340 656 312 710 312 C 790 312 860 366 860 448 C 860 542 780 642 600 780 Z" transform="translate(0,-40)"/>
+  </g>
+  <g fill="none" stroke="#f3d2b3" stroke-opacity=".25" stroke-width="2">
+    <circle cx="600" cy="560" r="390" stroke-dasharray="2 16"/>
+  </g>
+  <g fill="#fbe3c8">
+    <circle cx="160" cy="160" r="4"/><circle cx="360" cy="110" r="3"/><circle cx="560" cy="190" r="2.5"/><circle cx="820" cy="140" r="3.5"/><circle cx="1040" cy="240" r="4"/><circle cx="1100" cy="520" r="3"/><circle cx="120" cy="480" r="3"/><circle cx="170" cy="840" r="3.5"/><circle cx="1040" cy="880" r="3"/><circle cx="420" cy="1020" r="2.5"/><circle cx="880" cy="1040" r="3"/><circle cx="700" cy="960" r="2.5"/>
+  </g>
+  <path d="M960 120 a 70 70 0 1 0 50 118 a 56 56 0 1 1 -50 -118 Z" fill="#fbe3c8" opacity=".75"/>
+  <text x="600" y="1100" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="34" letter-spacing="12" fill="#f3d2b3" fill-opacity=".8">I &amp; S</text>
+</svg>

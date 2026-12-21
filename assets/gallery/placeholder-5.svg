@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Loc pentru o fotografie a noastră">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0a24"/><stop offset=".5" stop-color="#2b1f5e"/><stop offset="1" stop-color="#8a5a3c"/></linearGradient>
+    <radialGradient id="g1" cx=".78" cy=".3" r=".55"><stop offset="0" stop-color="#e2b714" stop-opacity=".4"/><stop offset="1" stop-color="#e2b714" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx=".15" cy=".82" r=".55"><stop offset="0" stop-color="#c76b84" stop-opacity=".4"/><stop offset="1" stop-color="#c76b84" stop-opacity="0"/></radialGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe3c8"/><stop offset=".6" stop-color="#e2b714"/><stop offset="1" stop-color="#e8a0a8"/></linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#g1)"/>
+  <rect width="1200" height="1200" fill="url(#g2)"/>
+  <g fill="none" stroke="#f3d2b3" stroke-opacity=".16" stroke-width="2">
+    <path d="M0 420 Q 300 330 600 420 T 1200 420"/>
+    <path d="M0 500 Q 300 410 600 500 T 1200 500"/>
+    <path d="M0 580 Q 300 490 600 580 T 1200 580"/>
+    <path d="M0 660 Q 300 570 600 660 T 1200 660"/>
+    <path d="M0 740 Q 300 650 600 740 T 1200 740"/>
+  </g>
+  <g transform="translate(560 360)">
+    <circle cx="190" cy="170" r="235" fill="none" stroke="url(#art)" stroke-width="3" stroke-opacity=".65"/>
+    <path d="M190 300 C 110 236 66 182 66 132 C 66 90 100 60 140 60 C 166 60 182 76 190 98 C 198 76 214 60 240 60 C 280 60 314 90 314 132 C 314 182 270 236 190 300 Z" fill="url(#art)" fill-opacity=".24" stroke="url(#art)" stroke-width="8" stroke-linejoin="round"/>
+  </g>
+  <g fill="#fbe3c8">
+    <circle cx="200" cy="180" r="4"/><circle cx="980" cy="200" r="3.5"/><circle cx="1060" cy="700" r="3"/><circle cx="140" cy="760" r="3"/><circle cx="760" cy="140" r="2.5"/><circle cx="420" cy="1100" r="2.5"/><circle cx="880" cy="1060" r="3"/>
+  </g>
+  <text x="600" y="1110" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="34" letter-spacing="12" fill="#f3d2b3" fill-opacity=".85">I &amp; S</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Loc pentru o fotografie a noastră">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#170f2e"/><stop offset=".55" stop-color="#55213f"/><stop offset="1" stop-color="#b0646a"/></linearGradient>
+    <radialGradient id="g1" cx=".24" cy=".2" r=".62"><stop offset="0" stop-color="#f3d2b3" stop-opacity=".5"/><stop offset="1" stop-color="#f3d2b3" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx=".82" cy=".86" r=".55"><stop offset="0" stop-color="#e2b714" stop-opacity=".34"/><stop offset="1" stop-color="#e2b714" stop-opacity="0"/></radialGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde9d4"/><stop offset=".55" stop-color="#e2b714"/><stop offset="1" stop-color="#e8a0a8"/></linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#g2)"/>
+  <rect width="1200" height="1200" fill="url(#g1)"/>
+  <circle cx="600" cy="560" r="360" fill="none" stroke="#f3d2b3" stroke-opacity=".2" stroke-width="2" stroke-dasharray="4 14"/>
+  <circle cx="600" cy="560" r="300" fill="none" stroke="#e2b714" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M600 760 C 440 640 370 542 370 452 C 370 372 434 318 508 318 C 554 318 584 342 600 384 C 616 342 646 318 692 318 C 766 318 830 372 830 452 C 830 542 760 640 600 760 Z" fill="url(#art)" fill-opacity=".2" stroke="url(#art)" stroke-width="9" stroke-linejoin="round"/>
+  <g fill="#fbe3c8">
+    <circle cx="190" cy="210" r="5"/><circle cx="310" cy="120" r="3"/><circle cx="960" cy="170" r="4"/><circle cx="1040" cy="330" r="3"/><circle cx="150" cy="520" r="3"/><circle cx="930" cy="930" r="4"/><circle cx="240" cy="980" r="3"/><circle cx="700" cy="110" r="3"/><circle cx="480" cy="230" r="2.5"/><circle cx="870" cy="760" r="2.5"/>
+  </g>
+  <text x="600" y="1080" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="34" letter-spacing="12" fill="#f3d2b3" fill-opacity=".8">I &amp; S</text>
+</svg>

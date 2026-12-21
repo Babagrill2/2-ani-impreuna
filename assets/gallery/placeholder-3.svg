@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Loc pentru o fotografie a noastră">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0f1b"/><stop offset=".5" stop-color="#6e2a3e"/><stop offset="1" stop-color="#d9a06a"/></linearGradient>
+    <radialGradient id="g1" cx=".2" cy=".8" r=".6"><stop offset="0" stop-color="#4a2a8a" stop-opacity=".5"/><stop offset="1" stop-color="#4a2a8a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx=".8" cy=".2" r=".55"><stop offset="0" stop-color="#fbe3c8" stop-opacity=".45"/><stop offset="1" stop-color="#fbe3c8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1dd"/><stop offset="1" stop-color="#e2b714"/></linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#g1)"/>
+  <rect width="1200" height="1200" fill="url(#g2)"/>
+  <circle cx="600" cy="560" r="290" fill="none" stroke="#fbe3c8" stroke-opacity=".55" stroke-width="3"/>
+  <circle cx="690" cy="560" r="290" fill="none" stroke="#e2b714" stroke-opacity=".5" stroke-width="3"/>
+  <circle cx="645" cy="560" r="210" fill="none" stroke="#fbe3c8" stroke-opacity=".2" stroke-width="2"/>
+  <g transform="translate(495 470) scale(1.25)">
+    <path d="M120 170 C 40 105 0 55 0 8 C 0 -34 33 -62 72 -62 C 97 -62 112 -48 120 -28 C 128 -48 143 -62 168 -62 C 207 -62 240 -34 240 8 C 240 55 200 105 120 170 Z" fill="url(#art)" fill-opacity=".26" stroke="url(#art)" stroke-width="7"/>
+  </g>
+  <g fill="#fff1dd">
+    <circle cx="200" cy="240" r="4"/><circle cx="1000" cy="300" r="4"/><circle cx="300" cy="960" r="3"/><circle cx="900" cy="900" r="3"/><circle cx="140" cy="600" r="2.5"/><circle cx="1060" cy="640" r="2.5"/><circle cx="640" cy="140" r="3"/><circle cx="420" cy="200" r="2.5"/>
+  </g>
+  <text x="600" y="1085" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="34" letter-spacing="12" fill="#fff1dd" fill-opacity=".85">I &amp; S</text>
+</svg>

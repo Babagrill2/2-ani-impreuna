@@ -22,36 +22,68 @@ window.SITE_CONFIG = {
      2. HERO (prima secțiune)
      ----------------------------------------------------------------------- */
   hero: {
-    kicker: "25.12.2024 — ∞",
+    kicker: "Cozy Christmas · 25.12.2024 — ∞",
     titleTop: "2 ani cu tine,",
     titleAccent: "zgribulit",
     // Poți folosi și HTML simplu, de exemplu <em>„noi”</em>
-    subtitle: "Iubirea noastră eternă a început într-o iarnă, iar de atunci fiecare zi are gust de <em>„noi”</em>. Pentru Irina, zgribulitul meu — povestea noastră abia începe.",
+    subtitle: "Iubirea noastră eternă a început într-o iarnă de Crăciun, iar de atunci fiecare sărbătoare are gust de <em>„noi”</em>. Pentru Irina, zgribulitul meu — Crăciunul nostru cozy abia începe.",
     ctaPrimary: "Citește povestea noastră",
     ctaSecondary: "Piesa noastră"
   },
 
   /* -----------------------------------------------------------------------
-     3. SCRISOAREA DE ANIVERSARE
+     3. SCRISOAREA DE CRĂCIUN
      Fiecare element din „paragraphs” devine un paragraf al scrisorii.
      ----------------------------------------------------------------------- */
   letter: {
     envelopeLabel: "Pentru Irina",
     envelopeHint: "Apasă să deschizi scrisoarea",
-    date: "25 decembrie 2026 · ziua noastră",
+    date: "25 decembrie 2026 · Crăciunul nostru",
     paragraphs: [
-      "Iubita mea, zgribulitul meu, nu-mi vine să cred că au trecut deja doi ani. Pe 25 decembrie 2026 sărbătorim doi ani împreună — și parcă tot ce a fost frumos în viața mea a început în iarna aceea, când ai intrat în ea și ai rămas.",
-      "Doi ani înseamnă nopți în care am adormit unul lângă altul, dimineți în care ne-am certat degeaba și ne-am împăcat imediat, râsete pe care nu le pot explica nimănui și momente în care mi-am dat seama că acasă nu e un loc, ci ești tu.",
-      "Mă uit la tine și mă gândesc la cât de norocos sunt. Ești omul care mă face să mă simt văzut, ascultat și iubit exact așa cum sunt. Cu tine, chiar și o zi obișnuită devine o amintire.",
+      "Iubita mea, zgribulitul meu, nu-mi vine să cred că au trecut deja doi ani. Pe 25 decembrie 2026 sărbătorim doi ani împreună chiar de Crăciun — și parcă tot ce a fost frumos în viața mea a început în iarna aceea, când ai intrat în ea și ai rămas.",
+      "Doi ani înseamnă nopți în care am adormit unul lângă altul, dimineți în care ne-am certat degeaba și ne-am împăcat imediat, râsete pe care nu le pot explica nimănui și seri întregi cu luminițe în brad, vin fiert și colinde în surdină. Am descoperit că acasă nu e un loc, ci ești tu.",
+      "Mă uit la tine și mă gândesc la cât de norocos sunt. Ești omul care mă face să mă simt văzut, ascultat și iubit exact așa cum sunt. Cu tine, chiar și o seară obișnuită de iarnă devine o amintire pe care vreau să o păstrez la fel de mult ca mirosul de scorțișoară.",
       "Nu știu ce ne rezervă viitorul și nu vreau să știu. Știu doar că orice s-ar întâmpla — bune, grele, frumoase sau neașteptate — eu vreau să le trăiesc pe toate cu tine. Vreau să construim împreună o iubire eternă, una care crește în fiecare an și care nu se termină niciodată.",
-      "La mulți ani nouă, iubirea mea! La mulți ani zgribulitului meu! Te iubesc mai mult decât știu să spun, și cu fiecare zi învăț să te iubesc și mai bine."
+      "La mulți ani nouă, iubirea mea! La mulți ani zgribulitului meu! Te iubesc mai mult decât știu să spun, și cu fiecare zi învăț să te iubesc și mai bine. Crăciun fericit, iubirea mea!"
     ],
     signature: "Al tău, pentru totdeauna,",
     signName: "Sebastian"
   },
 
   /* -----------------------------------------------------------------------
-     4. SOUNDTRACK — CHILDISH GAMBINO, „AWAKEN, MY LOVE!”
+     3b. COLȚUL NOSTRU COZY DE CRĂCIUN
+     Fiecare card are: icon, title, text.
+     Icon poate fi: "tree", "mug", "star", "gift", "ghost", "snowflake", "heart".
+     Poți adăuga sau șterge carduri liber — grila se generează singură.
+     ----------------------------------------------------------------------- */
+  cozy: {
+    subtitle: "Luminițe în brad, vin fiert cu scorțișoară și noi doi sub aceeași plapumă. Astea sunt sărbătorile noastre.",
+    items: [
+      {
+        icon: "tree",
+        title: "Bradul nostru",
+        text: "Îl împodobim împreună, cu aceleași globuri și aceleași povești spuse de fiecare dată. Tu alegi unde stă steaua, eu mă prefac că mă pricep la beteală."
+      },
+      {
+        icon: "mug",
+        title: "Vin fiert și colinde",
+        text: "Scorțișoară, portocală și melodia aceea pe care o punem pe repeat până ne rugăm de ea să se oprească. Nu ne rugăm niciodată prea tare."
+      },
+      {
+        icon: "star",
+        title: "Serile cu luminile stinse",
+        text: "Doar bradul aprins, un pahar și noi doi pe canapea. Acolo încape tot Crăciunul lumii, fără să încapă nimic altceva."
+      },
+      {
+        icon: "ghost",
+        title: "Dead by Daylight sub plapumă",
+        text: "Haine groase, ciocolată caldă și killer-ul care ne dă slug. Crăciunul nostru e cozy, dar exit gate-ul e sfânt."
+      }
+    ]
+  },
+
+  /* -----------------------------------------------------------------------
+     4. CHILDISH GAMBINO — „AWAKEN, MY LOVE!”
      Cum funcționează playerul:
        • Dacă pui o melodie locală în assets/ și scrii calea la „audioSrc”
          (ex: "assets/redbone.mp3"), butonul play o redă direct pe site.
@@ -74,7 +106,7 @@ window.SITE_CONFIG = {
     loadingNote: "Se încarcă melodia…",
     quote: "„Stay woke... că te iubesc în fiecare zi la fel de mult, indiferent de timp.”",
     paragraphs: [
-      "„Awaken, My Love!” are sunetul relației noastre: soul cald, funk psihedelic și un pic de roz topit. De fiecare dată când începe Redbone, timpul încetinește și e ca și cum am dansa în bucătărie la două dimineața.",
+      "„Awaken, My Love!” are sunetul relației noastre: soul cald, funk psihedelic și un pic de roz topit. De fiecare dată când începe Redbone, timpul încetinește și e ca și cum am dansa în bucătărie la două dimineața, printre firimituri de cozonac.",
       "Dacă ar fi să aleg o singură piesă care să ne descrie, ar fi asta: visătoare, senzuală, ușor dezechilibrată și imposibil de uitat. Și da: „stay woke” e doar o altă variantă pentru „te iubesc”."
     ],
     tracks: [
@@ -94,7 +126,7 @@ window.SITE_CONFIG = {
       date: "25 decembrie 2024",
       ghost: "2024",
       title: "Începutul nostru",
-      text: "Prima zi din restul vieții noastre. Printre luminile Crăciunului și emoțiile începutului, am descoperit că acasă poate fi o persoană. De atunci, 25 decembrie nu mai e doar Crăciunul — e ziua noastră.",
+      text: "Prima zi din restul vieții noastre. Printre luminile Crăciunului, miros de scorțișoară și emoțiile începutului, am descoperit că acasă poate fi o persoană. De atunci, 25 decembrie nu mai e doar Crăciunul — e ziua noastră.",
       photo: "",
       photoAlt: ""
     },
@@ -102,7 +134,7 @@ window.SITE_CONFIG = {
       date: "25 decembrie 2025",
       ghost: "2025",
       title: "Primul an împreună",
-      text: "Un an întreg de „bună dimineața”, de „ai grijă de tine”, de seri lungi și de dezvoltări la Dead by Daylight. Am învățat cum să râdem, să ne certăm și să ne împăcăm, și am înțeles că iubirea adevărată se construiește în fiecare zi.",
+      text: "Un an întreg de „bună dimineața”, de „ai grijă de tine”, de seri lungi cu vin fiert și de dezvoltări la Dead by Daylight. Am învățat cum să râdem, să ne certăm și să ne împăcăm, și am înțeles că iubirea adevărată se construiește în fiecare zi.",
       photo: "",
       photoAlt: ""
     },
@@ -110,7 +142,7 @@ window.SITE_CONFIG = {
       date: "25 decembrie 2026",
       ghost: "2026",
       title: "Aniversarea de 2 ani",
-      text: "Azi sărbătorim doi ani. Două ierni, două veri, două sute de motive în plus să te iubesc. Îți mulțumesc pentru fiecare zi în care ai ales să fii lângă mine. La mulți ani nouă, iubirea mea!",
+      text: "Azi sărbătorim doi ani chiar de Crăciun. Două ierni, două braduri împodobite, două sute de motive în plus să te iubesc. Îți mulțumesc pentru fiecare zi în care ai ales să fii lângă mine. La mulți ani nouă, iubirea mea!",
       photo: "",
       photoAlt: ""
     },
@@ -118,7 +150,7 @@ window.SITE_CONFIG = {
       date: "∞ · Viitorul",
       ghost: "∞",
       title: "Viitorul – Iubire eternă",
-      text: "Urmează nenumărate aniversări, case, călătorii, cafele de dimineață și multe alte seri în care ne dăm killer-ul slug. Orice s-ar întâmpla, vreau să le trăiesc pe toate cu tine. Pentru totdeauna e doar începutul.",
+      text: "Urmează nenumărate aniversări, case, călătorii, cafele de dimineață, Crăciunuri cozy și multe alte seri în care ne dăm killer-ul slug. Orice s-ar întâmpla, vreau să le trăiesc pe toate cu tine. Pentru totdeauna e doar începutul.",
       photo: "",
       photoAlt: ""
     }
@@ -129,7 +161,7 @@ window.SITE_CONFIG = {
      CUM ÎNLOCUIEȘTI POZELE:
        1. Pune pozele tale în folderul „assets/galerie/” (ex: poza-1.jpg).
        2. Schimbă „src” de mai jos în calea pozei: "assets/galerie/poza-1.jpg".
-       3. Șterge linia „placeholder: true” (rândul galben dispare singur).
+       3. Șterge linia „placeholder: true”.
        4. Scrie ce vrei la „caption” (textul de sub poză) și „alt” (descriere).
      „size” poate fi: "big" (mare, 2x2), "tall" (înaltă), "wide" (lată) sau "normal".
      Pozele sunt decupate automat ca să umple cardul, deci merge orice dimensiune.
@@ -137,43 +169,43 @@ window.SITE_CONFIG = {
   gallery: [
     {
       src: "assets/gallery/placeholder-1.svg",
-      alt: "Loc pentru prima noastră fotografie împreună",
-      caption: "Prima zi din restul vieții noastre",
+      alt: "Loc pentru prima noastră fotografie de Crăciun",
+      caption: "Prima iarnă împreună",
       size: "big",
       placeholder: true
     },
     {
       src: "assets/gallery/placeholder-2.svg",
-      alt: "Loc pentru o fotografie cu noi iarna",
-      caption: "Zâmbete de iarnă",
+      alt: "Loc pentru o fotografie cu noi sub luminile de Crăciun",
+      caption: "Sub luminile de Crăciun",
       size: "tall",
       placeholder: true
     },
     {
       src: "assets/gallery/placeholder-3.svg",
-      alt: "Loc pentru o fotografie cu noi și luminile orașului",
-      caption: "Luminile orașului",
+      alt: "Loc pentru o fotografie cu vin fiert și zâmbete",
+      caption: "Vin fiert și zâmbete",
       size: "normal",
       placeholder: true
     },
     {
       src: "assets/gallery/placeholder-4.svg",
-      alt: "Loc pentru o fotografie cu noi doi, zgribuliți",
-      caption: "Zgribuliți",
+      alt: "Loc pentru o fotografie cu noi doi, zgribuliți sub brad",
+      caption: "Zgribuliți sub brad",
       size: "normal",
       placeholder: true
     },
     {
       src: "assets/gallery/placeholder-5.svg",
-      alt: "Loc pentru o fotografie dintr-o seară liniștită",
-      caption: "Serile noastre liniștite",
+      alt: "Loc pentru o fotografie dintr-o seară cozy de iarnă",
+      caption: "Serile noastre cozy",
       size: "wide",
       placeholder: true
     },
     {
       src: "assets/gallery/placeholder-6.svg",
-      alt: "Loc pentru fotografia noastră preferată",
-      caption: "Pentru totdeauna",
+      alt: "Loc pentru fotografia noastră preferată de sărbători",
+      caption: "Moșul a venit",
       size: "wide",
       placeholder: true
     }
@@ -201,9 +233,9 @@ window.SITE_CONFIG = {
       "Pur și simplu cum ești tu. Irina. Zgribulitul meu. Iubirea mea."
     ],
     dbd: {
-      badge: "Dead by Daylight · echipa noastră",
+      badge: "Dead by Daylight · sub brad",
       text: "„Chiar și când ne dă killer-ul slug, tot cu tine vreau să fug spre exit gate.”",
-      small: "Regula noastră: nu ieșim din meci până nu ieșim amândoi."
+      small: "Apoi ne întoarcem sub plapumă, bem vin fiert și adormim unul în brațele celuilalt."
     }
   },
 
@@ -211,7 +243,8 @@ window.SITE_CONFIG = {
      8. SUBSOLUL PAGINII
      ----------------------------------------------------------------------- */
   footer: {
-    line: "25.12.2024 — ∞ · Iubire eternă, zgribulit",
-    note: "Făcut cu ♥ pentru Irina, zgribulitul meu. Ne vedem la 3 ani."
+    script: "Crăciun fericit, iubirea mea!",
+    line: "25.12.2024 — ∞ · Crăciunul nostru cozy",
+    note: "Făcut cu ♥ și multe luminițe pentru Irina, zgribulitul meu. Ne vedem la 3 ani."
   }
 };

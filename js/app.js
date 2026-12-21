@@ -79,6 +79,22 @@
         .join('');
     }
 
+    const cozy = cfg.cozy || {};
+    setText('#cozySub', cozy.subtitle);
+    const cozyGrid = $('#cozyGrid');
+    if (cozyGrid && Array.isArray(cozy.items)) {
+      const ICONS = ['tree', 'mug', 'star', 'gift', 'ghost', 'snowflake', 'heart'];
+      cozyGrid.innerHTML = cozy.items.map((item, i) => {
+        const icon = ICONS.includes(item.icon) ? item.icon : 'star';
+        return `<article class="cozy-card glass reveal" style="--d:${((i % 4) * 0.08).toFixed(2)}s">
+          <span class="cozy-card__icon" aria-hidden="true"><svg class="icon"><use href="#i-${icon}"/></svg></span>
+          <span class="cozy-card__num">${pad2(i + 1)}</span>
+          <h3>${item.title || ''}</h3>
+          <p>${item.text || ''}</p>
+        </article>`;
+      }).join('');
+    }
+
     const reasons = cfg.reasons || {};
     setText('#reasonsIntro', reasons.intro);
     const dbd = reasons.dbd || {};
@@ -87,6 +103,7 @@
     setText('#dbdSmall', dbd.small);
 
     const footer = cfg.footer || {};
+    setText('#footerScript', footer.script);
     if (footer.line) $('#footerLine').innerHTML = footer.line.replace('∞', '<span class="footer__inf">∞</span>');
     setText('#footerNote', footer.note);
   }
@@ -186,29 +203,31 @@
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
-    const COLORS = ['243,210,179', '255,255,255', '226,183,20', '232,160,168'];
+    /* Zăpadă albă-crem + bokeh cald de luminițe de Crăciun */
+    const SNOW = ['255,248,238', '255,255,255', '244,215,178', '255,236,208'];
+    const BOKEH = ['255,180,92', '255,209,102', '255,107,107', '143,227,168', '255,180,92'];
     let w = 0, h = 0, dpr = 1, particles = [], rafId = null;
 
     function spawn(initial) {
-      const big = Math.random() < 0.16;
+      const big = Math.random() < 0.17;
       return {
         x: Math.random() * w,
-        y: initial ? Math.random() * h : -14,
-        r: big ? 1.7 + Math.random() * 2.2 : 0.5 + Math.random() * 1.35,
-        vy: big ? 0.1 + Math.random() * 0.14 : 0.16 + Math.random() * 0.38,
+        y: initial ? Math.random() * h : -16,
+        r: big ? 2 + Math.random() * 2.8 : 0.6 + Math.random() * 1.5,
+        vy: big ? 0.08 + Math.random() * 0.12 : 0.16 + Math.random() * 0.4,
         driftPhase: Math.random() * Math.PI * 2,
         driftSpeed: 0.003 + Math.random() * 0.007,
-        sway: 0.1 + Math.random() * 0.22,
-        alpha: 0.22 + Math.random() * 0.55,
+        sway: 0.12 + Math.random() * 0.26,
+        alpha: big ? 0.16 + Math.random() * 0.2 : 0.28 + Math.random() * 0.55,
         twinkle: Math.random() * Math.PI * 2,
         twinkleSpeed: 0.008 + Math.random() * 0.022,
-        color: COLORS[(Math.random() * COLORS.length) | 0],
+        color: big ? BOKEH[(Math.random() * BOKEH.length) | 0] : SNOW[(Math.random() * SNOW.length) | 0],
         big
       };
     }
 
     function build() {
-      const count = Math.round(Math.min(85, Math.max(26, (w * h) / 23000)));
+      const count = Math.round(Math.min(95, Math.max(30, (w * h) / 21000)));
       particles = Array.from({ length: count }, () => spawn(true));
     }
 
@@ -238,9 +257,9 @@
           if (p.x < -16) p.x = w + 16;
           else if (p.x > w + 16) p.x = -16;
         }
-        const a = p.alpha * (0.62 + 0.38 * Math.sin(p.twinkle));
+        const a = p.alpha * (p.big ? (0.7 + 0.3 * Math.sin(p.twinkle)) : (0.62 + 0.38 * Math.sin(p.twinkle)));
         if (p.big) {
-          const rad = p.r * 5;
+          const rad = p.r * 5.5;
           const g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, rad);
           g.addColorStop(0, 'rgba(' + p.color + ',' + a.toFixed(3) + ')');
           g.addColorStop(1, 'rgba(' + p.color + ',0)');

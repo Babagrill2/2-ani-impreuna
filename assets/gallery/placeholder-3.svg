@@ -1,21 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Loc pentru o fotografie a noastră">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-label="Loc pentru o fotografie cu vin fiert și zâmbete">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0f1b"/><stop offset=".5" stop-color="#6e2a3e"/><stop offset="1" stop-color="#d9a06a"/></linearGradient>
-    <radialGradient id="g1" cx=".2" cy=".8" r=".6"><stop offset="0" stop-color="#4a2a8a" stop-opacity=".5"/><stop offset="1" stop-color="#4a2a8a" stop-opacity="0"/></radialGradient>
-    <radialGradient id="g2" cx=".8" cy=".2" r=".55"><stop offset="0" stop-color="#fbe3c8" stop-opacity=".45"/><stop offset="1" stop-color="#fbe3c8" stop-opacity="0"/></radialGradient>
-    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1dd"/><stop offset="1" stop-color="#e2b714"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#3a1a12"/><stop offset=".5" stop-color="#8e3a24"/><stop offset="1" stop-color="#c8424f"/></linearGradient>
+    <radialGradient id="g1" cx=".3" cy=".25" r=".6"><stop offset="0" stop-color="#ffe0a8" stop-opacity=".55"/><stop offset="1" stop-color="#ffe0a8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx=".8" cy=".85" r=".55"><stop offset="0" stop-color="#17382d" stop-opacity=".6"/><stop offset="1" stop-color="#17382d" stop-opacity="0"/></radialGradient>
+    <linearGradient id="mug" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#efd9b8"/></linearGradient>
   </defs>
   <rect width="1200" height="1200" fill="url(#bg)"/>
   <rect width="1200" height="1200" fill="url(#g1)"/>
   <rect width="1200" height="1200" fill="url(#g2)"/>
-  <circle cx="600" cy="560" r="290" fill="none" stroke="#fbe3c8" stroke-opacity=".55" stroke-width="3"/>
-  <circle cx="690" cy="560" r="290" fill="none" stroke="#e2b714" stroke-opacity=".5" stroke-width="3"/>
-  <circle cx="645" cy="560" r="210" fill="none" stroke="#fbe3c8" stroke-opacity=".2" stroke-width="2"/>
-  <g transform="translate(495 470) scale(1.25)">
-    <path d="M120 170 C 40 105 0 55 0 8 C 0 -34 33 -62 72 -62 C 97 -62 112 -48 120 -28 C 128 -48 143 -62 168 -62 C 207 -62 240 -34 240 8 C 240 55 200 105 120 170 Z" fill="url(#art)" fill-opacity=".26" stroke="url(#art)" stroke-width="7"/>
+  <ellipse cx="600" cy="990" rx="380" ry="60" fill="#2a100c" opacity=".45"/>
+  <g fill="none" stroke="#fff3da" stroke-opacity=".55" stroke-width="14" stroke-linecap="round">
+    <path d="M500 380 c-40 -60 40 -90 0 -150 c-30 -46 20 -70 14 -110"/>
+    <path d="M620 360 c-44 -66 44 -98 0 -164 c-32 -48 22 -74 16 -118"/>
+    <path d="M740 390 c-36 -54 36 -82 0 -136 c-26 -40 18 -62 12 -98"/>
   </g>
-  <g fill="#fff1dd">
-    <circle cx="200" cy="240" r="4"/><circle cx="1000" cy="300" r="4"/><circle cx="300" cy="960" r="3"/><circle cx="900" cy="900" r="3"/><circle cx="140" cy="600" r="2.5"/><circle cx="1060" cy="640" r="2.5"/><circle cx="640" cy="140" r="3"/><circle cx="420" cy="200" r="2.5"/>
+  <path d="M380 530 h470 v250 a170 170 0 0 1 -170 170 h-130 a170 170 0 0 1 -170 -170 Z" fill="url(#mug)"/>
+  <path d="M850 610 h70 a95 95 0 0 1 0 190 h-70" fill="none" stroke="url(#mug)" stroke-width="42" stroke-linecap="round"/>
+  <rect x="380" y="500" width="470" height="58" rx="26" fill="#f7e8d0"/>
+  <path d="M615 600 C 560 555 530 516 530 472 C 530 436 556 412 590 412 C 604 412 611 421 615 432 C 619 421 626 412 640 412 C 674 412 700 436 700 472 C 700 516 670 555 615 600 Z" fill="#c8424f"/>
+  <g fill="none" stroke="#f7e8d0" stroke-opacity=".8" stroke-width="8" stroke-linecap="round">
+    <path d="M240 720 l-34 58 M240 720 l34 58 M240 720 v68 M206 778 l68 0 M206 720 l68 0 M240 720 l-24 -36 M240 720 l24 -36"/>
   </g>
-  <text x="600" y="1085" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="34" letter-spacing="12" fill="#fff1dd" fill-opacity=".85">I &amp; S</text>
+  <g fill="none" stroke="#ffe9bc" stroke-opacity=".75" stroke-width="7" stroke-linecap="round">
+    <path d="M960 340 v96 M912 388 h96 M926 354 l68 68 M994 354 l-68 68"/>
+  </g>
+  <g fill="#fff5e6"><circle cx="170" cy="200" r="6"/><circle cx="1040" cy="180" r="5"/><circle cx="120" cy="520" r="4"/><circle cx="1080" cy="640" r="5"/><circle cx="330" cy="120" r="4"/><circle cx="820" cy="130" r="4"/><circle cx="160" cy="1010" r="5"/><circle cx="1010" cy="980" r="4"/></g>
+  <text x="600" y="1110" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="34" letter-spacing="12" fill="#fff3da" fill-opacity=".9">I &amp; S</text>
 </svg>
